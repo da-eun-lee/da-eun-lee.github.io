@@ -1,0 +1,187 @@
+- title: General Information
+  type: map
+  contents:
+    - name: Full Name
+      value: Daeun Lee, Ph.D.
+    - name: Position
+      value: Postdoctoral Research Fellow
+    - name: Affiliation
+      value: University of Oregon
+    - name: Email
+      value: daeunlee@umich.edu
+
+- title: Research Interests
+  type: list
+  contents:
+    - Hydroclimate and the water cycle, including large-scale moisture transport, precipitation extremes, and their environmental controls
+    - Atmospheric circulation, convective organization, and land–atmosphere feedbacks
+    - Earth system modeling across a hierarchy, from idealized to large-ensemble and high-resolution simulations of past, present, and future climates
+    - Scientific machine learning for model diagnostics and parameterization
+    - Climate data at scale, including reanalysis, satellite, and isotopic observations, reproducible workflows, and high-performance computing
+
+- title: Education
+  type: time_table
+  contents:
+    - title: Ph.D., Earth and Environmental Sciences
+      institution: University of Michigan, Ann Arbor, MI
+      year: 2020 - 2026
+      description:
+        - <u>Advisor:</u> Christopher J. Poulsen / <u>Co-advisor:</u> Julia E. Cole
+        - <u>Committee:</u> Richard B. Rood, Naomi E. Levin, Sierra V. Peterson
+        - "<u>Thesis:</u> <a href='https://deepblue.lib.umich.edu/items/c2a808e4-a5d2-493a-b5b4-65301e5ae223'>Decoupling Climate Signals: Ocean Equilibria, Tectonic Uplift, and Hydroclimate Dynamics from the Miocene to Modern Africa</a>"
+        - Graduate Certificate in Data Science and Machine Learning, Michigan Institute for Computational Discovery and Engineering (MICDE)
+    - title: M.S., Earth Science Education
+      institution: Ewha Womans University, Seoul, South Korea
+      year: 2018 - 2020
+      description:
+        - <u>Advisor:</u> Jeonghoon Lee
+        - "<u>Thesis:</u> Applications of continuous monitoring of water vapor isotopes: From the Southern Ocean to Antarctic coastal snowpack"
+    - title: B.S., Science Education / Earth Science Education
+      institution: Ewha Womans University, Seoul, South Korea
+      year: 2014 - 2018
+
+- title: Research Experience
+  type: time_table
+  contents:
+    - title: Postdoctoral Research Fellow
+      institution: University of Oregon
+      year: 2026 - Present
+      description:
+        - Develop high-resolution Earth system model simulations to investigate the drivers of hydrological extremes during past warm-house climate periods
+    - title: Graduate Student Research Assistant
+      institution: University of Michigan
+      year: 2021 - 2025
+      description:
+        - title: Turkana Miocene Project (NSF-FRES; PI C. J. Poulsen)
+          contents:
+            - Developed and executed high-resolution, isotope-enabled Earth system model simulations (iCESM 1.3, NCAR) to investigate drivers of water vapor transport, cloud formation, and precipitation variability, with an emphasis on tropical Africa
+            - Modified model boundary conditions and physical parameterizations for ocean circulation, moisture flux, and land–atmosphere feedbacks affecting rainfall onset, variability, and risk
+            - Led model–data integration using rainwater isotope, reanalysis, and in-situ/satellite datasets; installed and validated field monitoring stations for process evaluation
+            - Built reproducible Python pipelines for automated post-processing, diagnostics, and model–observation evaluation; produced documentation and reusable analysis tools for collaborators
+        - title: CZ17O Project (PI N. E. Levin)
+          contents:
+            - Conducted field sampling and analysis of soil and meteoric water isotopes
+    - title: Research Assistant
+      institution: Korea Polar Research Institute (KOPRI), Incheon, South Korea
+      year: 2018 - 2020
+      description:
+        - title: Reconstruction of past climate and environmental change, Victoria Land, Antarctica (PI S. D. Hur)
+          contents:
+            - Participated in shallow ice-core drilling on the Ross Ice Shelf, Antarctica; developed an isotopic transport model using non-traditional isotopic proxies
+        - title: Continuous water vapor isotope monitoring (PI Y. Han)
+          contents:
+            - Developed and calibrated continuous water vapor isotope measurement systems; performed measurements and satellite image analysis during research cruises
+    - title: Research Assistant
+      institution: Environmental Geochemistry Laboratory, Ewha Womans University, Seoul, South Korea
+      year: 2018 - 2020
+      description:
+        - Analyzed stable water vapor isotopes and their applications to the hydrological cycle (PI J. Lee)
+        - Characterized sub-glacier meltwater movement near Thwaites Glacier, West Antarctica, using seawater and meltwater isotopes
+        - Developed a non-traditional isotopic transport model
+
+- title: Peer-Reviewed Publications
+  type: list
+  contents:
+    - "<u>Lee, D.</u>, Sarr, A.-C., Acosta, R. P., and Poulsen, C. J. (2025) Multiple ocean equilibria and decoupling of Miocene atmospheric pCO<sub>2</sub> and regional temperatures. <i>Paleoceanography and Paleoclimatology</i>, 40(5), e2025PA005126. <a href='https://doi.org/10.1029/2025PA005126'>doi:10.1029/2025PA005126</a>"
+    - "Saslaw, M., Yang, D., <u>Lee, D.</u>, Poulsen, C. J., and Henkes, G. A. (2024) An isotope mass balance analysis of evaporative loss from Lake Turkana, Kenya using δ¹⁸O and δD of natural waters. <i>Water Resources Research</i>, 60(6), e2023WR036076. <a href='https://doi.org/10.1029/2023WR036076'>doi:10.1029/2023WR036076</a>"
+    - "Green, D. R., Ávila, J. N., Cote, S., Dirks, W., <u>Lee, D.</u>, Poulsen, C. J., Williams, I. S., and Smith, T. M. (2022) Fine-scaled climate variation in equatorial Africa revealed by modern and fossil primate teeth. <i>Proceedings of the National Academy of Sciences</i>, 119(35), e2123366119. <a href='https://doi.org/10.1073/pnas.2123366119'>doi:10.1073/pnas.2123366119</a>"
+    - "<u>Lee, D.</u>, Han, Y., Kim, S., Hur, S. D., and Lee, J. (2020) Development of a calibration system for stable water vapor isotope measurements using cavity ring-down spectroscopy. <i>Journal of the Geological Society of Korea</i>, 56(3), 395–403. <a href='https://doi.org/10.14770/jgsk.2020.56.3.395'>doi:10.14770/jgsk.2020.56.3.395</a>"
+
+- title: Conference Presentations
+  type: list
+  contents:
+    - "<u>Lee, D.</u>, Green, D. R., Wessling, E. G., et al., and Poulsen, C. J. (2026, Dec) Rethinking the amount effect: Moisture source and transport dynamics as drivers of rainwater isotope variability across tropical Africa. AGU Annual Meeting (AGU26), San Francisco, CA. PP11E-1294. (Poster) <a href='/agu2026/'>Supplementary page</a>"
+    - "<u>Lee, D.</u>, Holt, W. E., Campbell, L., Bahadori, A., and Poulsen, C. J. (2026, Dec) Impacts of Eastern African uplift and valley formation on Late Oligocene to Middle Miocene regional hydrology. AGU Annual Meeting (AGU26), San Francisco, CA. (Poster)"
+    - "Saslaw, M., <u>Lee, D.</u>, Tweedy, R., Green, D. R., Uno, K. T., Poulsen, C. J., and Henkes, G. A. (2024, Dec) Late Early Miocene climate in the Turkana Basin, Kenya from multi-proxy records and iCESM results. AGU Annual Meeting (AGU24), Washington, DC. (Poster)"
+    - "<u>Lee, D.</u> and Poulsen, C. J. (2024, Jun) Investigating hydroclimate changes in eastern Africa: A focus on the Miocene. NCAR CESM Workshop, Boulder, CO. (Poster)"
+    - "<u>Lee, D.</u> and Poulsen, C. J. (2024, Apr) Response of eastern African hydroclimate to Tethys Seaway closure and CO<sub>2</sub> forcing during the middle Miocene Climate Transition. Miocene Climate Workshop, Tucson, AZ. (Oral)"
+    - "<u>Lee, D.</u> and Poulsen, C. J. (2023, Dec) Response of eastern African hydroclimate to Tethys Seaway closure and CO<sub>2</sub>. AGU Annual Meeting (AGU23), San Francisco, CA. (Poster)"
+    - "<u>Lee, D.</u>, Poulsen, C. J., and Acosta, R. P. (2022, Dec) Multiple ocean equilibria cause decoupling of the atmospheric pCO<sub>2</sub> and regional temperatures. AGU Annual Meeting (AGU22), Chicago, IL. (Poster)"
+    - "<u>Lee, D.</u>, Acosta, R. P., and Poulsen, C. J. (2021, Dec) Modeling the effects of declining CO<sub>2</sub> and C4 vegetation expansion on late Miocene African environments. AGU Annual Meeting (AGU21). (Oral, remote)"
+    - "<u>Lee, D.</u>, Han, Y., Moon, J., Kim, S., Hwang, H., Hur, S. D., and Lee, J. (2019, Oct) Continuous measurements of water vapor isotopes on the Antarctic Ross Sea coastline. 74th Joint Conference of the Geological Society of Korea. (Oral)"
+    - "<u>Lee, D.</u>, Han, Y., Hur, S. D., and Lee, J. (2019, Apr) Characteristics of atmospheric water vapor isotopic composition over middle and high latitudes marine boundary layer. EGU General Assembly. (Poster)"
+    - "<u>Lee, D.</u>, Han, Y., Kim, S., Chang, C., Ahn, U. S., Hwang, H., Hur, S. D., and Lee, J. (2018, Oct) Moisture transportation process by altitude in Jeju Island using water vapor isotopes. 73rd Joint Conference of the Geological Society of Korea. (Poster)"
+    - "<u>Lee, D.</u>, Lee, J., Lee, W. S., Choi, H.-B., and Lee, S.-G. (2017, Oct) Comparison between total least squares and ordinary least squares for relationship of stable water isotopes. 72nd Joint Conference of the Geological Society of Korea. (Poster)"
+
+- title: Research Computing Awards
+  type: time_table
+  contents:
+    - title: High-resolution simulation of Late Cenozoic climate change over the East Africa Rift Valley with iCESM 1.3
+      institution: NCAR CISL allocation, 63,000,000 core-hours, Derecho HPC (UORE0004)
+      year: 2024 - Present
+    - title: Simulation of Late Cenozoic climate change over the East Africa Rift Valley with CESM
+      institution: NCAR CISL allocation, 13,000,000 core-hours, Cheyenne HPC (UMIC0084)
+      year: 2021 - 2025
+    - title: Influence of C4 plants on East African hydroclimate during the Miocene
+      institution: NCAR CISL allocation, 300,000 core-hours, Cheyenne HPC (UMIC0080)
+      year: 2021 - 2023
+
+- title: Honors, Fellowships, and Grants
+  type: time_table
+  contents:
+    - year: 2021, 2025
+      title: Departmental Fellowship, University of Michigan
+    - year: 2021, 2025
+      title: Rackham Graduate Student Research Grant, University of Michigan
+    - year: 2022 - 2024
+      title: Rackham Graduate Student Conference Travel Grant, University of Michigan
+    - year: 2022
+      title: Turner Research Grant, University of Michigan
+    - year: 2024
+      title: CESM Workshop Early Career Researcher Travel Grant, NCAR
+    - year: 2024
+      title: Miocene Workshop Early Career Researcher Travel Grant, University of Arizona
+
+- title: Technical Skills
+  type: map
+  contents:
+    - name: Earth system models & HPC
+      value: CESM / iCESM / E3SM; NCAR Cheyenne & Derecho; U-M Great Lakes; PBS/SLURM; MPI parallelization; 100+ TB of model, reanalysis, and observational data
+    - name: Machine learning & AI
+      value: PyTorch, TensorFlow; deep learning model training; physics-informed neural networks for parameterization, evaluation, and diagnostic pipelines
+    - name: Programming & data analysis
+      value: Python (xarray, dask, numpy, pandas, scipy, cartopy), Fortran, C++, NCL, MATLAB, R; Git and collaborative, documented codebases
+    - name: Observations & reanalysis
+      value: ERA5, NCEP, MERRA-2, CMIP6, IMERG, MUR, station/in-situ data; model–observation evaluation and bias diagnostics
+    - name: Laboratory & field
+      value: Stable water isotope analysis (cavity ring-down spectroscopy); field sampling of rainwater, soil, glacier meltwater, and marine boundary layer air
+
+- title: Field Experience
+  type: time_table
+  contents:
+    - year: May 2023
+      description:
+        - Meteoric and surface water sampling, Kenya
+    - year: Jan 2023
+      description:
+        - Soil water sampling, Mojave National Preserve, CA
+    - year: Jun 2022
+      description:
+        - Meteoric and surface water sampling, Kenya
+    - year: Nov 2021
+      description:
+        - Installed a stable water isotope analyzer (Picarro CRDS) and precipitation monitoring stations, Mpala Research Centre, Kenya
+    - year: Nov 2018
+      description:
+        - Water vapor isotope measurements in the marine boundary layer, Antarctic Ocean research cruise from Christchurch, NZ to Jangbogo Station, Antarctica
+    - year: 2018 - 2019
+      description:
+        - Shallow ice-core drilling with surface water vapor isotope monitoring, Tourmaline Plateau, Antarctica (Dec 2018 – Feb 2019)
+        - Continuous water vapor isotope monitoring, KOPRI, Incheon, South Korea
+
+- title: Teaching, Mentorship, and Outreach
+  type: time_table
+  contents:
+    - year: 2024
+      title: Co-chair, Michigan Geophysical Union, University of Michigan
+    - year: 2023
+      title: Co-instructor, Stable Isotopes in Ecohydrology Workshop, Mpala Research Centre, Kenya
+    - year: 2022 - 2024
+      title: Mentor, cataLIST (Ladies in Science and Technology) Mentoring Circles, University of Michigan
+    - year: 2020
+      title: Graduate Student Instructor, Introduction to Environmental Sciences, University of Michigan
+    - year: 2018 - 2019
+      title: Instructor, Geochemistry, Ewha Womans University
+    - year: 2016 - 2017
+      title: Pre-service Teacher, Earth Science / Science, Sookmyung Women's Middle School and Gwang-nam Middle School, Seoul
+    - title: Science Communication Fellow, University of Michigan Museum of Natural History
